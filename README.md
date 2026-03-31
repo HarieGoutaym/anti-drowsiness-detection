@@ -62,6 +62,6 @@ The ESP32 hosts a live HTML dashboard accessible at `192.168.4.1` after connecti
 
 ## Author
 
-**Harie Goutaym D A** — B.Tech ECE (IoT), Amrita Vishwa Vidyapeetham
+**Harie Goutaym D A** — B.Tech ELC (IoT), Amrita Vishwa Vidyapeetham
 
 [LinkedIn](https://linkedin.com/in/harie-goutaym-d-a-67722a36a)
